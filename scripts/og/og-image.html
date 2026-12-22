@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @font-face { font-family: 'Inter'; font-weight: 100 900; src: url('../../public/fonts/inter-latin.woff2') format('woff2'); }
+  @font-face { font-family: 'Inter'; font-weight: 100 900; src: url('../../public/fonts/inter-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: 'JetBrains Mono'; font-weight: 100 800; src: url('../../public/fonts/jetbrains-mono-latin.woff2') format('woff2'); }
+  @font-face { font-family: 'JetBrains Mono'; font-weight: 100 800; src: url('../../public/fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-024F, U+1E00-1EFF; }
+
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    padding: 84px 96px;
+    background: #0c0e12;
+    color: #e9ecf2;
+    font-family: 'Inter', sans-serif;
+  }
+  body::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(#3d404a 1.6px, transparent 1.6px);
+    background-size: 28px 28px;
+    -webkit-mask-image: radial-gradient(ellipse 75% 90% at 85% 25%, #000 20%, transparent 75%);
+    mask-image: radial-gradient(ellipse 75% 90% at 85% 25%, #000 20%, transparent 75%);
+  }
+  main { position: relative; display: flex; flex-direction: column; height: 100%; }
+  .mark { width: 76px; height: 78px; }
+  .eyebrow {
+    display: flex; align-items: center; gap: 12px;
+    margin-top: 44px;
+    color: #b0b3be; font: 500 24px/1 'JetBrains Mono', monospace;
+  }
+  .dot { width: 11px; height: 11px; border-radius: 50%; background: #4ade80; }
+  h1 { margin-top: 22px; font-size: 92px; font-weight: 700; letter-spacing: -0.035em; line-height: 1; }
+  .headline { margin-top: 22px; color: #b0b3be; font-size: 36px; font-weight: 450; letter-spacing: -0.01em; }
+  .stack { margin-top: 20px; color: #7d808d; font: 400 24px/1 'JetBrains Mono', monospace; }
+  footer {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: auto;
+    padding-top: 26px;
+    border-top: 1px solid #24262e;
+    color: #7d808d; font: 400 22px/1 'JetBrains Mono', monospace;
+  }
+  footer b { color: #e9ecf2; font-weight: 500; }
+</style>
+</head>
+<body>
+<main>
+  <svg class="mark" viewBox="371 87 462 470" aria-hidden="true">
+    <polygon points="412,206 596,96 650,184" fill="#c6c8cd"/>
+    <polygon points="596,96 798,212 650,184" fill="#8e9198"/>
+    <polygon points="412,206 650,184 556,338" fill="#dfe0e4"/>
+    <polygon points="412,206 556,338 406,428" fill="#a3a6ac"/>
+    <polygon points="406,428 556,338 634,452 604,548" fill="#7f828a"/>
+    <polygon points="650,184 634,452 556,338" fill="#62656d"/>
+    <polygon points="650,184 798,212 788,436 634,452" fill="#45484f"/>
+    <polygon points="634,452 788,436 604,548" fill="#2c2e34"/>
+  </svg>
+  <p class="eyebrow"><span class="dot"></span> Yazılım Geliştirici · 42 Öğrencisi</p>
+  <h1>Hüseyin Sarpkaya</h1>
+  <p class="headline">Sistem yazılımı ve backend geliştiriyorum.</p>
+  <p class="stack">C · C++ · Python · FastAPI · PostgreSQL · Docker</p>
+  <footer>
+    <span><b>huseyinsarpkaya.github.io</b></span>
+    <span>Projeler · tarayıcıda canlı demolar</span>
+  </footer>
+</main>
+</body>
+</html>

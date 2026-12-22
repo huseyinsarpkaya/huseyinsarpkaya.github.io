@@ -1,0 +1,172 @@
+{
+  "generatedAt": "2026-10-09T19:14:30.396Z",
+  "user": {
+    "login": "huseyinsarpkaya",
+    "name": "Hüseyin Sarpkaya",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/185193857?v=4",
+    "htmlUrl": "https://github.com/huseyinsarpkaya",
+    "followers": 31,
+    "publicRepos": 11,
+    "createdAt": "2024-10-16T10:06:53Z"
+  },
+  "repos": {
+    "CppModules_0-4": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/CppModules_0-4",
+      "language": "C++",
+      "languages": {
+        "C++": 150273,
+        "Makefile": 7270
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-05-02T16:17:58Z",
+      "pushedAt": "2026-05-02T16:20:57Z",
+      "commits": 1,
+      "files": 105
+    },
+    "CppModules_0-9": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/CppModules_0-9",
+      "language": "C++",
+      "languages": {
+        "C++": 230266,
+        "Makefile": 14279
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-05-01T15:29:33Z",
+      "pushedAt": "2026-05-11T09:58:46Z",
+      "commits": 3,
+      "files": 189
+    },
+    "Fractol": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/Fractol",
+      "language": "C",
+      "languages": {
+        "C": 19559,
+        "Makefile": 500
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-03-18T15:23:43Z",
+      "pushedAt": "2025-05-31T09:33:05Z",
+      "commits": 7,
+      "files": 13
+    },
+    "get_next_line": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/get_next_line",
+      "language": "C",
+      "languages": {
+        "C": 5720
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-12-02T13:53:59Z",
+      "pushedAt": "2024-12-16T08:37:32Z",
+      "commits": 10,
+      "files": 3
+    },
+    "Libft": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/Libft",
+      "language": "C",
+      "languages": {
+        "C": 41715,
+        "Makefile": 747
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-10-16T10:08:52Z",
+      "pushedAt": "2024-11-04T09:36:42Z",
+      "commits": 7,
+      "files": 37
+    },
+    "Minitalk": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/Minitalk",
+      "language": "C",
+      "languages": {
+        "C": 8866,
+        "Makefile": 942
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-01-18T18:38:29Z",
+      "pushedAt": "2025-01-30T17:19:12Z",
+      "commits": 4,
+      "files": 7
+    },
+    "Mini_shell": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/Mini_shell",
+      "language": "C",
+      "languages": {
+        "C": 149695,
+        "Shell": 25906,
+        "Makefile": 1853
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-09-18T17:52:06Z",
+      "pushedAt": "2025-09-19T12:38:46Z",
+      "commits": 3,
+      "files": 72
+    },
+    "PHILOSOPHERSS": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/PHILOSOPHERSS",
+      "language": "C",
+      "languages": {
+        "C": 23169,
+        "Makefile": 353
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-07-02T21:51:27Z",
+      "pushedAt": "2025-07-02T21:51:52Z",
+      "commits": 1,
+      "files": 11
+    },
+    "printf": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/printf",
+      "language": "C",
+      "languages": {
+        "C": 9634,
+        "Makefile": 336
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-10-16T10:11:36Z",
+      "pushedAt": "2024-12-02T07:31:48Z",
+      "commits": 8,
+      "files": 8
+    },
+    "Push_swap": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/Push_swap",
+      "language": "C",
+      "languages": {
+        "C": 24736,
+        "Makefile": 463
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2025-03-15T14:45:25Z",
+      "pushedAt": "2025-03-15T14:45:55Z",
+      "commits": 1,
+      "files": 14
+    },
+    "Webserver": {
+      "htmlUrl": "https://github.com/huseyinsarpkaya/Webserver",
+      "language": "C++",
+      "languages": {
+        "C++": 92656,
+        "HTML": 5272,
+        "Python": 2404,
+        "JavaScript": 2087,
+        "Makefile": 844,
+        "CSS": 510
+      },
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-08-29T10:16:00Z",
+      "pushedAt": "2026-08-29T10:19:29Z",
+      "commits": 1,
+      "files": 48
+    }
+  }
+}

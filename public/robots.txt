@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huseyinsarpkaya.github.io/sitemap.xml
