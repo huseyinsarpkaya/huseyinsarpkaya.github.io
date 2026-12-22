@@ -32,7 +32,7 @@ kodunu satır satır JavaScript'e taşıdım; üçü de tarayıcıda canlı demo
 - **React 19 + Vite**, sunucu ya da veritabanı yok; GitHub Pages'te statik olarak yayınlanıyor.
 - Ağır hesaplar (fraktal çizimi, CGI) **Web Worker**'larda; demolar yalnızca açıldıklarında yükleniyor.
 - GitHub verisi (repo tarihleri, dil oranları) site çalışırken değil, **build sırasında** çekiliyor.
-  GitHub Actions her push'ta ve her gün bu veriyi yenileyip siteyi yeniden yayınlıyor.
+  GitHub Actions her push'ta bu veriyi yenileyip siteyi yeniden yayınlıyor.
 - Her sayfa için ayrı HTML üretiliyor (arama motorları ve paylaşım önizlemesi için).
 - Lighthouse: erişilebilirlik, en iyi uygulamalar ve SEO'da 100.
 
